@@ -6,6 +6,7 @@
 
 ## Trạng thái (2026-12-24)
 - Q1 xong: tập suy biến từ ABO (`docs/DATA.md`, `data/synth_manifest.json`). Chạy lại: `scripts/fetch_abo.py` rồi `scripts/build_synth.py` (đặt `STUDIO_CACHE`). Q2 xong: `scripts/eval_quality.py` (~3 phút) → `data/quality_eval.json`; bright/edge yếu (xem PROGRESS).
+- G1 xong (2026-12-25): `studio/segment.py`, `scripts/fetch_g1.py` + `eval_segment.py` → `data/seg_eval_*.json`; u2netp IoU 0,535 > GrabCut 0,430 trên 120 ảnh (xem PROGRESS). Cần `onnxruntime opencv-python-headless pyarrow psutil` trong venv.
 - Việc tiếp: mục đầu tiên chưa tick trong `docs/TASKS.md`.
 
 ## Gotchas

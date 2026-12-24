@@ -1,3 +1,7 @@
 pytest
 numpy
 pillow
+onnxruntime
+opencv-python-headless
+pyarrow
+psutil

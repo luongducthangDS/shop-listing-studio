@@ -3,7 +3,7 @@
 - [x] Điểm mờ (phương sai Laplacian) và thống kê phơi sáng trên ảnh xám numpy (`studio/quality.py`, test).
 - [x] **Q1 Tập suy biến** từ ảnh sản phẩm license mở (ghi `docs/DATA.md`): làm mờ Gaussian, giảm/tăng sáng, thu nhỏ, cắt mép với tham số biết trước → nhãn lỗi; chia dev/test cố định.
 - [x] **Q2 Kiểm chất lượng** ngưỡng chọn trên dev cho từng lỗi (mờ, tối, cháy sáng, độ phân giải, chạm mép); P/R có CI trên test; thông điệp hướng dẫn chụp lại tiếng Việt.
-- [ ] **G1 Tách nền** u2netp (onnxruntime) + baseline GrabCut; IoU/boundary F trên tập có mask công khai; RAM và thời gian CPU.
+- [x] **G1 Tách nền** u2netp (onnxruntime) + baseline GrabCut; IoU/boundary F trên tập có mask công khai; RAM và thời gian CPU.
 - [ ] **C1 Ghép ảnh** nền trắng, căn giữa theo bbox mask, lề 8–10 %, vuông 1:1, ≥ 800 px; test trên ảnh tổng hợp (vật thể biết vị trí).
 - [ ] **L1 Nội dung** VLM mở chạy CPU (hoặc API tuỳ chọn) → thuộc tính + tiêu đề + mô tả; luật kiểm tiêu đề; độ đúng thuộc tính trên tập có nhãn.
 - [ ] **S1 Sản phẩm: API** `app/main.py` FastAPI: endpoint xử lý chính (giới hạn dung lượng/độ dài, kiểm định dạng bằng nội dung file chứ không bằng đuôi), `/healthz`, `/api/samples`. Không lưu file người dùng. Test bằng TestClient với dữ liệu tự sinh.
