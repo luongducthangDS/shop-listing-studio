@@ -4,8 +4,11 @@
 - 2026-12-24: dựng repo, 6 docs, `studio/quality.py` điểm mờ bằng phương sai Laplacian và thống kê phơi sáng (tối, cháy sáng) trên ảnh xám numpy; 4 test.
 - 2026-12-24: Q1 xong: `scripts/fetch_abo.py` (260 ảnh ABO, CC BY 4.0), `studio/synth.py`, `scripts/build_synth.py` → `data/synth_manifest.json` (2210 mẫu, dev/test chia theo ảnh nguồn); ghi `docs/DATA.md`; 8 test.
 
+- 2026-12-24: Q2 xong: `studio/quality.py` (`features`, `pick_threshold`, `bootstrap_ci`, `check`, thông điệp tiếng Việt), `scripts/eval_quality.py` → `data/quality_eval.json`. Ngưỡng chọn trên dev (max F1), P/R trên test, CI 95 % bootstrap theo ảnh nguồn (1000 lần, seed 0). Mỗi lỗi: dương = nhãn lỗi đó, âm = mọi mẫu còn lại (kể cả lỗi khác). Số test (P / R): blur 0,66 / 0,67; dark 0,92 / 1,00; bright 0,34 / 0,59; lowres 0,96 / 1,00; edge 0,06 / 0,79 (19 dương). CI đầy đủ trong JSON. 11 test.
+
 ## Lỗi / còn hở
-- Chưa có model hay số đo P/R. `edge` test chỉ 19 mẫu dương (CI rộng).
+- Chưa có model G1/L1. `edge` test chỉ 19 mẫu dương (CI rộng).
+- Q2 yếu: bright (sat) P 0,34 vì nền ABO đã trắng; edge P 0,06 (nghi: nhiều ảnh nguồn sạch vốn chạm mép nên nhãn âm nhiễu, unverified); blur lẫn với ảnh thu nhỏ/cắt. Chưa thử đặc trưng khác.
 
 ## Bước tiếp
-- Q2: chọn ngưỡng trên dev, P/R + CI trên test.
+- G1: tách nền u2netp + GrabCut. (Q2 có thể cải: đặc trưng bright/edge tốt hơn.)

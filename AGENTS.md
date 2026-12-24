@@ -5,7 +5,7 @@
 Đọc trước: [docs/RULES.md](docs/RULES.md) > [docs/PRD.md](docs/PRD.md) > [ARCHITECTURE](docs/ARCHITECTURE.md), [DESIGN](docs/DESIGN.md), [TASKS](docs/TASKS.md), [PROGRESS](docs/PROGRESS.md).
 
 ## Trạng thái (2026-12-24)
-- Q1 xong: tập suy biến từ ABO (`docs/DATA.md`, `data/synth_manifest.json`). Chạy lại: `scripts/fetch_abo.py` rồi `scripts/build_synth.py` (đặt `STUDIO_CACHE`). Chưa có số đo P/R.
+- Q1 xong: tập suy biến từ ABO (`docs/DATA.md`, `data/synth_manifest.json`). Chạy lại: `scripts/fetch_abo.py` rồi `scripts/build_synth.py` (đặt `STUDIO_CACHE`). Q2 xong: `scripts/eval_quality.py` (~3 phút) → `data/quality_eval.json`; bright/edge yếu (xem PROGRESS).
 - Việc tiếp: mục đầu tiên chưa tick trong `docs/TASKS.md`.
 
 ## Gotchas
